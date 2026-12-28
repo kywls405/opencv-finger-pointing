@@ -1,0 +1,32 @@
+# Generated files and dependencies
+/build/
+/external/
+**/.vs/
+**/x64/
+**/Debug/
+**/Release/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.tlog/
+
+# Local Visual Studio and OpenCV settings
+*.user
+*.suo
+/config/OpenCV.local.props
+
+# Original presentation and recordings remain local
+/local-materials/
+
+# Credentials and editor/OS files
+.env
+.env.*
+!.env.example
+storage_state.json
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/

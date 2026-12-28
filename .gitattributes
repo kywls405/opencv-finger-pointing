@@ -1,0 +1,11 @@
+* text=auto
+# Preserve the original source bytes, including its CRLF line endings.
+*.cpp -text
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
+*.filters text eol=crlf
+*.props text eol=crlf
+*.example text eol=crlf
+*.md text eol=lf
+*.png binary
+*.bmp binary

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <!-- The directory containing include/ and x64/. Do not commit your local copy. -->
+    <OpenCVRoot>C:\opencv\build</OpenCVRoot>
+    <OpenCVLibraryVersion>345</OpenCVLibraryVersion>
+    <OpenCVToolset>vc15</OpenCVToolset>
+  </PropertyGroup>
+</Project>
