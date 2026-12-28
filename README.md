@@ -2,17 +2,28 @@
 
 A C++ / OpenCV system that estimates an index finger's pointing direction from webcam frames and highlights the connected edge of the indicated object. The pipeline combines optical flow, image gradients, and breadth-first search (BFS).
 
+[![Recorded webcam demonstration: finger direction and connected object-edge selection](docs/images/project-overview.webp)](docs/images/project-overview.webp)
+
+*Recorded webcam demonstration: finger direction and connected object-edge selection.*
+
+[Algorithm](docs/algorithm.md) · [Build](docs/reproducibility.md) · [Validation](docs/validation.md)
+
 Developed as a university term project for **Advanced Electrical and Electronic Design and Software Practice**. The final presentation was delivered on **30 November 2026**.
 
 ## Demonstration
 
-The following images are extracted unchanged from the final presentation.
+The lead image and examples below are taken from the final presentation.
+
+<details>
+<summary>More recorded selection examples</summary>
 
 | Scissors selection | Figure selection |
 | --- | --- |
 | ![Pointing toward the scissors and highlighting its connected edge](docs/images/demo/demo-1.png) | ![Pointing toward the figure and highlighting its connected edge](docs/images/demo/demo-2.png) |
 | **Laptop selection** | **Basketball selection** |
 | ![Pointing toward the laptop and highlighting its connected edge](docs/images/demo/demo-3.png) | ![Pointing toward the basketball and highlighting its connected edge](docs/images/demo/demo-4.png) |
+
+</details>
 
 | Overlay | Meaning |
 | --- | --- |
