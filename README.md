@@ -60,6 +60,8 @@ See [algorithm notes](docs/algorithm.md) for the implementation map, parameters,
 
 The final C++ source is preserved byte for byte. Project paths and build settings were reorganized so that the repository does not depend on a developer's absolute directory. Slide decks, the exported PDF, demo recordings, third-party binaries, and build output are excluded from Git.
 
+Image origins and the included reference samples are documented in [asset notes](docs/assets.md).
+
 ## Build and run
 
 Validated toolchain: **Windows x64, Visual Studio 2022 (v143), Windows SDK 10, and OpenCV 3.4.5**. Install the **Desktop development with C++** workload and provide the matching OpenCV x64 libraries.
@@ -97,11 +99,3 @@ Keep the camera, background, and target objects still. Move a hand with only the
 - Quantitative accuracy, frame rate, and robustness across the four hand poses have not been established.
 
 The presentation proposes improved edge-pair and fingertip search conditions, temporal stabilization, and quantitative evaluation as future work. See [validation status](docs/validation.md) for the checks performed during repository preparation.
-
-## Related work
-
-- [Engineering portfolio](https://kywls405.github.io)
-- [Zynq FFT software optimization](https://github.com/kywls405/zynq-fft-software-optimization)
-- [RISC-V CNN accelerator optimization](https://github.com/kywls405/riscv-cnn-accelerator-optimization)
-
-Image origins and the included reference samples are documented in [asset notes](docs/assets.md).
